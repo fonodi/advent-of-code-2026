@@ -13,7 +13,7 @@ for (let rowIndex = 0; rowIndex < rows.length; ++rowIndex) {
 			// Check if there is a bottom left corner at all
 			if (!rows[rowIndex + distance]) continue
 			// check if there is a hash in the bottom left corner
-			if (rows[rowIndex + distance][hashIndex] !== '#') continue
+			if (rows[rowIndex + distance][charIndex] !== '#') continue
 			// If there is one going to , than check if there is a bottom right corner
 			// if there IS a bottom right corner, add to the square count
 			if (rows[rowIndex + distance][hashIndex] === '#') {
